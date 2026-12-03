@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotion Detector</title>
+    <script src="{{ url_for('static', filename='mywebscript.js') }}"></script>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 850px; margin: 60px auto; padding: 0 22px; color: #243247; }
+        h1 { color: #174a7e; }
+        textarea { width: 100%; min-height: 110px; padding: 12px; box-sizing: border-box; font-size: 16px; }
+        button { margin-top: 14px; padding: 11px 22px; border: 0; background: #1769aa; color: white; cursor: pointer; border-radius: 4px; }
+        #system_response { margin-top: 24px; padding: 16px; background: #f1f5f9; border-radius: 5px; min-height: 24px; }
+    </style>
+</head>
+<body>
+    <h1>Emotion Detector</h1>
+    <p>Enter a sentence to identify its emotions.</p>
+    <textarea id="textToAnalyze" placeholder="Enter text here..."></textarea>
+    <br>
+    <button type="button" onclick="RunSentimentAnalysis()">Run Emotion Detection</button>
+    <div id="system_response" role="status" aria-live="polite"></div>
+</body>
+</html>
